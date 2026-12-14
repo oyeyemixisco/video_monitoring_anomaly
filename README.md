@@ -2,6 +2,16 @@
 
 A CPU-based computer vision prototype for monitoring traffic scenes, detecting unusual foreground occupancy and motion, and investigating robustness to illumination changes and camera jitter.
 
+### Dashboard
+
+<img width="1792" height="1120" alt="Screenshot 2026-12-14 at 12 40 43" src="https://github.com/user-attachments/assets/0fe1f1a1-cf90-4c31-8fed-cf86b3b32909" />
+
+<img width="1792" height="1120" alt="Screenshot 2026-12-14 at 12 41 26" src="https://github.com/user-attachments/assets/35dac41a-7196-42ff-9066-9a15195e9596" />
+
+<img width="1792" height="1120" alt="Screenshot 2026-12-14 at 12 43 40" src="https://github.com/user-attachments/assets/cca00601-3b51-46a7-acee-fd335cd935ea" />
+
+
+
 ## Method
 
 - MOG2 background subtraction, ROI masking and morphological filtering.
@@ -37,11 +47,17 @@ The robust pipeline reduced false alarms on the controlled benchmark, while the 
 
 ## Visualisations
 
-![Segmentation comparison](results/demo/examples.png)
+### Events
 
-![Anomaly score over time](results/demo/alarm_trace.png)
+<img width="1792" height="1120" alt="Screenshot 2026-12-14 at 12 42 54" src="https://github.com/user-attachments/assets/1cd65e42-ce41-4d8f-98a6-9de4e1b8b019" />
 
-<!-- Add dashboard and normal/alarm screenshots here. -->
+<img width="1792" height="1120" alt="Screenshot 2026-12-14 at 12 42 48" src="https://github.com/user-attachments/assets/8d1606f6-613e-4ec2-a8c0-7a0737018504" />
+
+
+### Alarm event
+
+<img width="1792" height="1120" alt="Screenshot 2026-12-14 at 12 44 22" src="https://github.com/user-attachments/assets/fd05b87b-a5ae-4e1c-bf3b-d9b774f29210" />
+
 
 Green boxes indicate foreground regions during normal activity; red boxes indicate a scene-level alarm. The yellow rectangle defines the monitoring ROI.
 
