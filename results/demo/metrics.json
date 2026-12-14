@@ -1,0 +1,33 @@
+{
+  "dataset": "controlled synthetic traffic-like video",
+  "seed": 42,
+  "frames": 240,
+  "evaluated_frames": 210,
+  "positive_frames": 40,
+  "metrics": {
+    "baseline": {
+      "precision": 0.46774193548387094,
+      "recall": 0.725,
+      "f1": 0.5686274509803921,
+      "false_alarm_rate": 0.19411764705882353,
+      "mean_foreground_iou_non_jitter": 0.6585980220698797,
+      "fps_processing_only": 82.65029644556564,
+      "tn": 137,
+      "fp": 33,
+      "fn": 11,
+      "tp": 29
+    },
+    "robust": {
+      "precision": 1.0,
+      "recall": 0.95,
+      "f1": 0.9743589743589743,
+      "false_alarm_rate": 0.0,
+      "mean_foreground_iou_non_jitter": 0.8861338499366114,
+      "fps_processing_only": 58.303679161102615,
+      "tn": 170,
+      "fp": 0,
+      "fn": 2,
+      "tp": 38
+    }
+  }
+}

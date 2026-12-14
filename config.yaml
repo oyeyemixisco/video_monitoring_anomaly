@@ -1,0 +1,12 @@
+width: 320
+height: 200
+roi: [12, 72, 308, 184]
+history: 150
+variance_threshold: 20
+warmup: 30
+learning_rate: 0.002
+min_area: 35
+occupancy_threshold: 0.18
+motion_threshold: 6.0
+motion_min_occupancy: 0.08
+persistence: 3
