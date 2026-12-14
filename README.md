@@ -20,6 +20,9 @@ A CPU-based computer vision prototype for monitoring traffic scenes, detecting u
 - Farneback optical flow and persistent, rule-based anomaly detection.
 - Streamlit interface, YAML configuration, annotated video and automated tests.
 
+<img width="1500" height="570" alt="image" src="https://github.com/user-attachments/assets/4b8cbe1d-9a89-44b1-a304-fd95b6642455" />
+
+
 ## Results
 
 ### Controlled synthetic benchmark
