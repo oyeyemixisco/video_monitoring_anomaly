@@ -89,4 +89,4 @@ python video.py data/highway.mp4 --out results/video
 
 ## Limitations
 
-The synthetic benchmark was developed alongside the algorithm and uses a high-contrast obstruction. CDnet results measure foreground segmentation, not real-world anomaly detection accuracy. The system uses a fixed ROI and rule-based scene alarms, not semantic accident recognition. It is a research prototype, not a safety-certified system.
+CDnet results measure foreground segmentation, not real-world anomaly detection accuracy. The system uses a fixed ROI and rule-based scene alarms, not semantic accident recognition. It is a research prototype, not a safety-certified system.
